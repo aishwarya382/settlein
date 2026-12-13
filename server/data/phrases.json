@@ -1,0 +1,902 @@
+[
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "How much to Indiranagar?",
+    "native": "ಇಂದಿರಾನಗರಕ್ಕೆ ಎಷ್ಟು?",
+    "transliteration": "Indiranagarakke eshtu?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Please put the meter on",
+    "native": "ದಯವಿಟ್ಟು ಮೀಟರ್ ಹಾಕಿ",
+    "transliteration": "Dayavittu meter haaki",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Stop right here",
+    "native": "ಇಲ್ಲೇ ನಿಲ್ಲಿಸಿ",
+    "transliteration": "Ille nillisi",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "That is too expensive",
+    "native": "ಅದು ತುಂಬಾ ದುಬಾರಿ",
+    "transliteration": "Adu tumba dubaari",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "Can you reduce the price?",
+    "native": "ಬೆಲೆ ಕಡಿಮೆ ಮಾಡುತ್ತೀರಾ?",
+    "transliteration": "Bele kadime maadutteera?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Where is the metro station?",
+    "native": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+    "transliteration": "Metro nildana ellide?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Turn left ahead",
+    "native": "ಮುಂದೆ ಎಡಕ್ಕೆ ತಿರುಗಿ",
+    "transliteration": "Munde edakke tirugi",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "No sugar, please",
+    "native": "ಸಕ್ಕರೆ ಬೇಡ",
+    "transliteration": "Sakkare beda",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "Less spicy please",
+    "native": "ಖಾರ ಕಡಿಮೆ ಇರಲಿ",
+    "transliteration": "Khaara kadime irali",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "Call an ambulance",
+    "native": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಯಿರಿ",
+    "transliteration": "Ambulance kareyiri",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "I need police help",
+    "native": "ನನಗೆ ಪೊಲೀಸ್ ಸಹಾಯ ಬೇಕು",
+    "transliteration": "Nanage police sahaaya beku",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "housing",
+    "english": "Is water available 24/7?",
+    "native": "24 ಗಂಟೆ ನೀರು ಸಿಗುತ್ತದೆಯೇ?",
+    "transliteration": "24 gante neeru siguttadeye?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "housing",
+    "english": "What is the advance deposit?",
+    "native": "ಅಡ್ವಾನ್ಸ್ ಡೆಪಾಸಿಟ್ ಎಷ್ಟು?",
+    "transliteration": "Advance deposit eshtu?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "How much to Indiranagar? (2)",
+    "native": "ಇಂದಿರಾನಗರಕ್ಕೆ ಎಷ್ಟು?",
+    "transliteration": "Indiranagarakke eshtu?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Please put the meter on (2)",
+    "native": "ದಯವಿಟ್ಟು ಮೀಟರ್ ಹಾಕಿ",
+    "transliteration": "Dayavittu meter haaki",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Stop right here (2)",
+    "native": "ಇಲ್ಲೇ ನಿಲ್ಲಿಸಿ",
+    "transliteration": "Ille nillisi",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "That is too expensive (2)",
+    "native": "ಅದು ತುಂಬಾ ದುಬಾರಿ",
+    "transliteration": "Adu tumba dubaari",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "Can you reduce the price? (2)",
+    "native": "ಬೆಲೆ ಕಡಿಮೆ ಮಾಡುತ್ತೀರಾ?",
+    "transliteration": "Bele kadime maadutteera?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Where is the metro station? (2)",
+    "native": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+    "transliteration": "Metro nildana ellide?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Turn left ahead (2)",
+    "native": "ಮುಂದೆ ಎಡಕ್ಕೆ ತಿರುಗಿ",
+    "transliteration": "Munde edakke tirugi",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "No sugar, please (2)",
+    "native": "ಸಕ್ಕರೆ ಬೇಡ",
+    "transliteration": "Sakkare beda",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "Less spicy please (2)",
+    "native": "ಖಾರ ಕಡಿಮೆ ಇರಲಿ",
+    "transliteration": "Khaara kadime irali",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "Call an ambulance (2)",
+    "native": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಯಿರಿ",
+    "transliteration": "Ambulance kareyiri",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "I need police help (2)",
+    "native": "ನನಗೆ ಪೊಲೀಸ್ ಸಹಾಯ ಬೇಕು",
+    "transliteration": "Nanage police sahaaya beku",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "housing",
+    "english": "Is water available 24/7? (2)",
+    "native": "24 ಗಂಟೆ ನೀರು ಸಿಗುತ್ತದೆಯೇ?",
+    "transliteration": "24 gante neeru siguttadeye?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "housing",
+    "english": "What is the advance deposit? (2)",
+    "native": "ಅಡ್ವಾನ್ಸ್ ಡೆಪಾಸಿಟ್ ಎಷ್ಟು?",
+    "transliteration": "Advance deposit eshtu?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "How much to Indiranagar? (3)",
+    "native": "ಇಂದಿರಾನಗರಕ್ಕೆ ಎಷ್ಟು?",
+    "transliteration": "Indiranagarakke eshtu?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Please put the meter on (3)",
+    "native": "ದಯವಿಟ್ಟು ಮೀಟರ್ ಹಾಕಿ",
+    "transliteration": "Dayavittu meter haaki",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Stop right here (3)",
+    "native": "ಇಲ್ಲೇ ನಿಲ್ಲಿಸಿ",
+    "transliteration": "Ille nillisi",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "That is too expensive (3)",
+    "native": "ಅದು ತುಂಬಾ ದುಬಾರಿ",
+    "transliteration": "Adu tumba dubaari",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "Can you reduce the price? (3)",
+    "native": "ಬೆಲೆ ಕಡಿಮೆ ಮಾಡುತ್ತೀರಾ?",
+    "transliteration": "Bele kadime maadutteera?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Where is the metro station? (3)",
+    "native": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+    "transliteration": "Metro nildana ellide?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Turn left ahead (3)",
+    "native": "ಮುಂದೆ ಎಡಕ್ಕೆ ತಿರುಗಿ",
+    "transliteration": "Munde edakke tirugi",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "No sugar, please (3)",
+    "native": "ಸಕ್ಕರೆ ಬೇಡ",
+    "transliteration": "Sakkare beda",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "Less spicy please (3)",
+    "native": "ಖಾರ ಕಡಿಮೆ ಇರಲಿ",
+    "transliteration": "Khaara kadime irali",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "Call an ambulance (3)",
+    "native": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಯಿರಿ",
+    "transliteration": "Ambulance kareyiri",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "I need police help (3)",
+    "native": "ನನಗೆ ಪೊಲೀಸ್ ಸಹಾಯ ಬೇಕು",
+    "transliteration": "Nanage police sahaaya beku",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "housing",
+    "english": "Is water available 24/7? (3)",
+    "native": "24 ಗಂಟೆ ನೀರು ಸಿಗುತ್ತದೆಯೇ?",
+    "transliteration": "24 gante neeru siguttadeye?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "housing",
+    "english": "What is the advance deposit? (3)",
+    "native": "ಅಡ್ವಾನ್ಸ್ ಡೆಪಾಸಿಟ್ ಎಷ್ಟು?",
+    "transliteration": "Advance deposit eshtu?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "How much to Indiranagar? (4)",
+    "native": "ಇಂದಿರಾನಗರಕ್ಕೆ ಎಷ್ಟು?",
+    "transliteration": "Indiranagarakke eshtu?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Please put the meter on (4)",
+    "native": "ದಯವಿಟ್ಟು ಮೀಟರ್ ಹಾಕಿ",
+    "transliteration": "Dayavittu meter haaki",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "auto",
+    "english": "Stop right here (4)",
+    "native": "ಇಲ್ಲೇ ನಿಲ್ಲಿಸಿ",
+    "transliteration": "Ille nillisi",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "That is too expensive (4)",
+    "native": "ಅದು ತುಂಬಾ ದುಬಾರಿ",
+    "transliteration": "Adu tumba dubaari",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "bargaining",
+    "english": "Can you reduce the price? (4)",
+    "native": "ಬೆಲೆ ಕಡಿಮೆ ಮಾಡುತ್ತೀರಾ?",
+    "transliteration": "Bele kadime maadutteera?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Where is the metro station? (4)",
+    "native": "ಮೆಟ್ರೋ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?",
+    "transliteration": "Metro nildana ellide?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "directions",
+    "english": "Turn left ahead (4)",
+    "native": "ಮುಂದೆ ಎಡಕ್ಕೆ ತಿರುಗಿ",
+    "transliteration": "Munde edakke tirugi",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "No sugar, please (4)",
+    "native": "ಸಕ್ಕರೆ ಬೇಡ",
+    "transliteration": "Sakkare beda",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "kn",
+    "category": "food",
+    "english": "Less spicy please (4)",
+    "native": "ಖಾರ ಕಡಿಮೆ ಇರಲಿ",
+    "transliteration": "Khaara kadime irali",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "Call an ambulance (4)",
+    "native": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಯಿರಿ",
+    "transliteration": "Ambulance kareyiri",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "kn",
+    "category": "emergency",
+    "english": "I need police help (4)",
+    "native": "ನನಗೆ ಪೊಲೀಸ್ ಸಹಾಯ ಬೇಕು",
+    "transliteration": "Nanage police sahaaya beku",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "How much to the station?",
+    "native": "स्टेशन तक कितना होगा?",
+    "transliteration": "Station tak kitna hoga?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Please turn on the meter",
+    "native": "कृपया मीटर चालू करें",
+    "transliteration": "Kripaya meter chalu karein",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Stop right here",
+    "native": "यहीं रोकिए",
+    "transliteration": "Yahien rokiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "That is too expensive",
+    "native": "यह बहुत महंगा है",
+    "transliteration": "Yah bahut mahanga hai",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "Give a fair price",
+    "native": "सही दाम लगाइए",
+    "transliteration": "Sahi daam lagaiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Where is the metro station?",
+    "native": "मेट्रो स्टेशन कहाँ है?",
+    "transliteration": "Metro station kahan hai?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Turn right ahead",
+    "native": "आगे दाएं मुड़ें",
+    "transliteration": "Aage daayein mudein",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "Less spicy please",
+    "native": "कम तीखा रखिए",
+    "transliteration": "Kam teekha rakhiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "One bottle of water",
+    "native": "एक बोतल पानी दीजिए",
+    "transliteration": "Ek botal paani dijiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "Call an ambulance",
+    "native": "एम्बुलेंस बुलाइए",
+    "transliteration": "Ambulance bulaiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "I need police help",
+    "native": "मुझे पुलिस की मदद चाहिए",
+    "transliteration": "Mujhe police ki madad chahiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "housing",
+    "english": "Is water available 24/7?",
+    "native": "क्या 24 घंटे पानी आता है?",
+    "transliteration": "Kya 24 ghante paani aata hai?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "housing",
+    "english": "What is the security deposit?",
+    "native": "सिक्योरिटी डिपॉजिट कितना है?",
+    "transliteration": "Security deposit kitna hai?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "How much to the station? (2)",
+    "native": "स्टेशन तक कितना होगा?",
+    "transliteration": "Station tak kitna hoga?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Please turn on the meter (2)",
+    "native": "कृपया मीटर चालू करें",
+    "transliteration": "Kripaya meter chalu karein",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Stop right here (2)",
+    "native": "यहीं रोकिए",
+    "transliteration": "Yahien rokiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "That is too expensive (2)",
+    "native": "यह बहुत महंगा है",
+    "transliteration": "Yah bahut mahanga hai",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "Give a fair price (2)",
+    "native": "सही दाम लगाइए",
+    "transliteration": "Sahi daam lagaiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Where is the metro station? (2)",
+    "native": "मेट्रो स्टेशन कहाँ है?",
+    "transliteration": "Metro station kahan hai?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Turn right ahead (2)",
+    "native": "आगे दाएं मुड़ें",
+    "transliteration": "Aage daayein mudein",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "Less spicy please (2)",
+    "native": "कम तीखा रखिए",
+    "transliteration": "Kam teekha rakhiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "One bottle of water (2)",
+    "native": "एक बोतल पानी दीजिए",
+    "transliteration": "Ek botal paani dijiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "Call an ambulance (2)",
+    "native": "एम्बुलेंस बुलाइए",
+    "transliteration": "Ambulance bulaiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "I need police help (2)",
+    "native": "मुझे पुलिस की मदद चाहिए",
+    "transliteration": "Mujhe police ki madad chahiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "housing",
+    "english": "Is water available 24/7? (2)",
+    "native": "क्या 24 घंटे पानी आता है?",
+    "transliteration": "Kya 24 ghante paani aata hai?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "housing",
+    "english": "What is the security deposit? (2)",
+    "native": "सिक्योरिटी डिपॉजिट कितना है?",
+    "transliteration": "Security deposit kitna hai?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "How much to the station? (3)",
+    "native": "स्टेशन तक कितना होगा?",
+    "transliteration": "Station tak kitna hoga?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Please turn on the meter (3)",
+    "native": "कृपया मीटर चालू करें",
+    "transliteration": "Kripaya meter chalu karein",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Stop right here (3)",
+    "native": "यहीं रोकिए",
+    "transliteration": "Yahien rokiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "That is too expensive (3)",
+    "native": "यह बहुत महंगा है",
+    "transliteration": "Yah bahut mahanga hai",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "Give a fair price (3)",
+    "native": "सही दाम लगाइए",
+    "transliteration": "Sahi daam lagaiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Where is the metro station? (3)",
+    "native": "मेट्रो स्टेशन कहाँ है?",
+    "transliteration": "Metro station kahan hai?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Turn right ahead (3)",
+    "native": "आगे दाएं मुड़ें",
+    "transliteration": "Aage daayein mudein",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "Less spicy please (3)",
+    "native": "कम तीखा रखिए",
+    "transliteration": "Kam teekha rakhiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "One bottle of water (3)",
+    "native": "एक बोतल पानी दीजिए",
+    "transliteration": "Ek botal paani dijiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "Call an ambulance (3)",
+    "native": "एम्बुलेंस बुलाइए",
+    "transliteration": "Ambulance bulaiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "I need police help (3)",
+    "native": "मुझे पुलिस की मदद चाहिए",
+    "transliteration": "Mujhe police ki madad chahiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "housing",
+    "english": "Is water available 24/7? (3)",
+    "native": "क्या 24 घंटे पानी आता है?",
+    "transliteration": "Kya 24 ghante paani aata hai?",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "housing",
+    "english": "What is the security deposit? (3)",
+    "native": "सिक्योरिटी डिपॉजिट कितना है?",
+    "transliteration": "Security deposit kitna hai?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "How much to the station? (4)",
+    "native": "स्टेशन तक कितना होगा?",
+    "transliteration": "Station tak kitna hoga?",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Please turn on the meter (4)",
+    "native": "कृपया मीटर चालू करें",
+    "transliteration": "Kripaya meter chalu karein",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "auto",
+    "english": "Stop right here (4)",
+    "native": "यहीं रोकिए",
+    "transliteration": "Yahien rokiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "That is too expensive (4)",
+    "native": "यह बहुत महंगा है",
+    "transliteration": "Yah bahut mahanga hai",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "bargaining",
+    "english": "Give a fair price (4)",
+    "native": "सही दाम लगाइए",
+    "transliteration": "Sahi daam lagaiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Where is the metro station? (4)",
+    "native": "मेट्रो स्टेशन कहाँ है?",
+    "transliteration": "Metro station kahan hai?",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "directions",
+    "english": "Turn right ahead (4)",
+    "native": "आगे दाएं मुड़ें",
+    "transliteration": "Aage daayein mudein",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "Less spicy please (4)",
+    "native": "कम तीखा रखिए",
+    "transliteration": "Kam teekha rakhiye",
+    "audioUrl": "",
+    "difficulty": 2
+  },
+  {
+    "language": "hi",
+    "category": "food",
+    "english": "One bottle of water (4)",
+    "native": "एक बोतल पानी दीजिए",
+    "transliteration": "Ek botal paani dijiye",
+    "audioUrl": "",
+    "difficulty": 3
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "Call an ambulance (4)",
+    "native": "एम्बुलेंस बुलाइए",
+    "transliteration": "Ambulance bulaiye",
+    "audioUrl": "",
+    "difficulty": 1
+  },
+  {
+    "language": "hi",
+    "category": "emergency",
+    "english": "I need police help (4)",
+    "native": "मुझे पुलिस की मदद चाहिए",
+    "transliteration": "Mujhe police ki madad chahiye",
+    "audioUrl": "",
+    "difficulty": 2
+  }
+]

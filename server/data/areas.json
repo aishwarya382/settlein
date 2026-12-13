@@ -1,0 +1,52 @@
+[
+  {
+    "city": "Bengaluru",
+    "locality": "Indiranagar",
+    "location": { "type": "Point", "coordinates": [77.6408, 12.9784] },
+    "rentRanges": { "oneBhkMin": 20000, "oneBhkMax": 32000, "twoBhkMin": 34000, "twoBhkMax": 55000 },
+    "safetyRating": 4.5,
+    "transport": { "metroNearby": true, "busFrequency": "high", "commuteScore": 9 },
+    "groceryAndFood": ["Reliance Fresh", "Nandini Parlour", "Darshini hubs"],
+    "communityFromStates": ["Maharashtra", "Kerala", "Delhi", "Tamil Nadu"]
+  },
+  {
+    "city": "Bengaluru",
+    "locality": "BTM Layout",
+    "location": { "type": "Point", "coordinates": [77.6101, 12.9166] },
+    "rentRanges": { "oneBhkMin": 13000, "oneBhkMax": 22000, "twoBhkMin": 22000, "twoBhkMax": 35000 },
+    "safetyRating": 4.1,
+    "transport": { "metroNearby": true, "busFrequency": "high", "commuteScore": 8 },
+    "groceryAndFood": ["More Supermarket", "Udupi eateries", "PG-friendly messes"],
+    "communityFromStates": ["Bihar", "Uttar Pradesh", "West Bengal", "Maharashtra"]
+  },
+  {
+    "city": "Hyderabad",
+    "locality": "Madhapur",
+    "location": { "type": "Point", "coordinates": [78.3915, 17.4483] },
+    "rentRanges": { "oneBhkMin": 14000, "oneBhkMax": 24000, "twoBhkMin": 24000, "twoBhkMax": 40000 },
+    "safetyRating": 4.4,
+    "transport": { "metroNearby": true, "busFrequency": "high", "commuteScore": 9 },
+    "groceryAndFood": ["Ratnadeep", "D-Mart", "24x7 tiffin centers"],
+    "communityFromStates": ["Maharashtra", "Karnataka", "Odisha", "Delhi"]
+  },
+  {
+    "city": "Pune",
+    "locality": "Kothrud",
+    "location": { "type": "Point", "coordinates": [73.8077, 18.5074] },
+    "rentRanges": { "oneBhkMin": 12000, "oneBhkMax": 20000, "twoBhkMin": 20000, "twoBhkMax": 32000 },
+    "safetyRating": 4.6,
+    "transport": { "metroNearby": true, "busFrequency": "medium", "commuteScore": 8 },
+    "groceryAndFood": ["D-Mart", "Local Sabzi Mandis", "Polis/Messes"],
+    "communityFromStates": ["Gujarat", "Madhya Pradesh", "Karnataka"]
+  },
+  {
+    "city": "Chennai",
+    "locality": "Adyar",
+    "location": { "type": "Point", "coordinates": [80.2565, 13.0012] },
+    "rentRanges": { "oneBhkMin": 14000, "oneBhkMax": 23000, "twoBhkMin": 24000, "twoBhkMax": 38000 },
+    "safetyRating": 4.7,
+    "transport": { "metroNearby": false, "busFrequency": "high", "commuteScore": 8 },
+    "groceryAndFood": ["Nilgiris", "Saravana Bhavan", "Fresh fish markets"],
+    "communityFromStates": ["Kerala", "Andhra Pradesh", "Karnataka"]
+  }
+]

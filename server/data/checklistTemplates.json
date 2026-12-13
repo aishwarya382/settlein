@@ -1,0 +1,198 @@
+{
+  "version": "1.0.0",
+  "templates": [
+    {
+      "key": "rental_agreement",
+      "title": {
+        "en": "Sign Rental Agreement & Police Verification",
+        "hi": "किराया समझौता और पुलिस सत्यापन",
+        "kn": "ಬಾಡಿಗೆ ಒಪ್ಪಂದ ಮತ್ತು ಪೊಲೀಸ್ ಪರಿಶೀಲನೆ"
+      },
+      "category": "housing",
+      "officialLink": "https://igrs.karnataka.gov.in/",
+      "requiredDocs": ["Aadhaar", "PAN", "Passport Photo"],
+      "steps": [
+        "Negotiate deposit, notice period, and maintenance terms",
+        "Execute stamped rental agreement (11-month or registered)",
+        "Complete tenant police verification if required by city"
+      ],
+      "defaultDeadlineDays": 7,
+      "dependsOn": [],
+      "rules": {
+        "appliesWhen": { "isRenting": true },
+        "stateOverrides": {
+          "Karnataka": {
+            "steps": [
+              "Execute e-stamped rental agreement on ₹100/₹200 stamp paper",
+              "Register on Karnataka Seva Sindhu if >11 months"
+            ]
+          },
+          "Maharashtra": {
+            "officialLink": "https://efilingigr.maharashtra.gov.in/",
+            "steps": [
+              "Complete online Leave & License biometric registration",
+              "Submit Mumbai/Pune Police tenant verification form online"
+            ]
+          }
+        },
+        "pairOverrides": {}
+      }
+    },
+    {
+      "key": "aadhaar_address_update",
+      "title": {
+        "en": "Update Aadhaar Address",
+        "hi": "आधार पता अपडेट करें",
+        "kn": "ಆಧಾರ್ ವಿಳಾಸವನ್ನು ನವೀಕರಿಸಿ"
+      },
+      "category": "identity",
+      "officialLink": "https://myaadhaar.uidai.gov.in/",
+      "requiredDocs": ["Rental Agreement", "Existing Aadhaar"],
+      "steps": [
+        "Log in to myAadhaar portal with OTP",
+        "Upload registered rental agreement or utility bill",
+        "Pay ₹50 fee and save URN for tracking"
+      ],
+      "defaultDeadlineDays": 21,
+      "dependsOn": ["rental_agreement"],
+      "rules": {
+        "appliesWhen": {},
+        "stateOverrides": {},
+        "pairOverrides": {}
+      }
+    },
+    {
+      "key": "bank_kyc_update",
+      "title": {
+        "en": "Update Bank KYC & Address",
+        "hi": "बैंक केवाईसी और पता अपडेट करें",
+        "kn": "ಬ್ಯಾಂಕ್ ಕೆವೈಸಿ ಮತ್ತು ವಿಳಾಸ ನವೀಕರಿಸಿ"
+      },
+      "category": "finance",
+      "officialLink": "https://www.rbi.org.in/",
+      "requiredDocs": ["Updated Aadhaar", "PAN"],
+      "steps": [
+        "Submit address update request via netbanking or branch",
+        "Upload updated Aadhaar as OVD"
+      ],
+      "defaultDeadlineDays": 30,
+      "dependsOn": ["aadhaar_address_update"],
+      "rules": {
+        "appliesWhen": {},
+        "stateOverrides": {},
+        "pairOverrides": {}
+      }
+    },
+    {
+      "key": "gas_connection",
+      "title": {
+        "en": "Transfer or Apply for LPG Gas Connection",
+        "hi": "एलपीजी गैस कनेक्शन ट्रांसफर या नया आवेदन",
+        "kn": "ಎಲ್‌ಪಿಜಿ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ವರ್ಗಾವಣೆ ಅಥವಾ ಹೊಸ ಅರ್ಜಿ"
+      },
+      "category": "utilities",
+      "officialLink": "https://mylpg.in/",
+      "requiredDocs": ["Aadhaar", "Rental Agreement", "Subscription Voucher (if transfer)"],
+      "steps": [
+        "Apply for e-SV transfer online or surrender cylinder at origin",
+        "Register with local distributor in destination city"
+      ],
+      "defaultDeadlineDays": 14,
+      "dependsOn": ["rental_agreement"],
+      "rules": {
+        "appliesWhen": { "needsGasConnection": true },
+        "stateOverrides": {},
+        "pairOverrides": {}
+      }
+    },
+    {
+      "key": "vehicle_registration_transfer",
+      "title": {
+        "en": "Vehicle Re-registration & Road Tax (NOC)",
+        "hi": "वाहन पुनः पंजीकरण और रोड टैक्स",
+        "kn": "ವಾಹನ ಮರು-ನೋಂದಣಿ ಮತ್ತು ರಸ್ತೆ ತೆರಿಗೆ"
+      },
+      "category": "transport",
+      "officialLink": "https://parivahan.gov.in/",
+      "requiredDocs": ["RC Book", "Form 28 (NOC)", "Insurance", "PUC", "Address Proof"],
+      "steps": [
+        "Obtain Form 28 NOC from origin RTO",
+        "Pay destination state road tax within grace period",
+        "Apply for re-registration at local RTO"
+      ],
+      "defaultDeadlineDays": 90,
+      "dependsOn": ["aadhaar_address_update"],
+      "rules": {
+        "appliesWhen": { "hasVehicle": true },
+        "stateOverrides": {
+          "Karnataka": {
+            "defaultDeadlineDays": 30,
+            "steps": [
+              "Obtain Form 28 NOC from origin RTO",
+              "Pay Karnataka lifetime road tax within 30 days of entry",
+              "Apply for KA series re-registration on Vahan"
+            ]
+          },
+          "Telangana": {
+            "defaultDeadlineDays": 30
+          }
+        },
+        "pairOverrides": {
+          "Maharashtra->Karnataka": {
+            "defaultDeadlineDays": 30,
+            "steps": [
+              "Get MH RTO NOC (Form 28) + police clearance",
+              "Pay KA road tax within 30 days to avoid penalty",
+              "Claim pro-rata road tax refund from MH RTO"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "driving_licence_address",
+      "title": {
+        "en": "Update Driving Licence Address",
+        "hi": "ड्राइविंग लाइसेंस पता अपडेट करें",
+        "kn": "ಚಾಲನಾ ಪರವಾನಗಿ ವಿಳಾಸ ನವೀಕರಿಸಿ"
+      },
+      "category": "transport",
+      "officialLink": "https://sarathi.parivahan.gov.in/",
+      "requiredDocs": ["Driving Licence", "Updated Aadhaar"],
+      "steps": [
+        "Apply for Change of Address on Sarathi Parivahan",
+        "Upload address proof and pay fee"
+      ],
+      "defaultDeadlineDays": 60,
+      "dependsOn": ["aadhaar_address_update"],
+      "rules": {
+        "appliesWhen": { "hasVehicle": true },
+        "stateOverrides": {},
+        "pairOverrides": {}
+      }
+    },
+    {
+      "key": "voter_id_transfer",
+      "title": {
+        "en": "Transfer Voter ID Constituency (Form 8)",
+        "hi": "मतदाता पहचान पत्र स्थानांतरण (फॉर्म 8)",
+        "kn": "ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ ವರ್ಗಾವಣೆ (ಫಾರ್ಮ್ 8)"
+      },
+      "category": "civic",
+      "officialLink": "https://voters.eci.gov.in/",
+      "requiredDocs": ["EPIC Number", "Updated Aadhaar"],
+      "steps": [
+        "Log in to Voters' Service Portal",
+        "Submit Form 8 for shifting of residence",
+        "Verify BLO visit"
+      ],
+      "defaultDeadlineDays": 90,
+      "dependsOn": ["aadhaar_address_update"],
+      "rules": {
+        "appliesWhen": {},
+        "stateOverrides": {},
+        "pairOverrides": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "city": "Bengaluru",
+  "currency": "INR",
+  "source": "SettleIn Bengaluru Relocation Benchmark (editable local dataset)",
+  "lastUpdated": "2026-12-01",
+  "disclaimer": "All figures are estimates and may vary by exact locality, building, and personal habits.",
+  "lifestyles": {
+    "pg": {
+      "label": "PG (Paying Guest)",
+      "monthly": {
+        "rent": 11000,
+        "food": 3500,
+        "commute": 2000,
+        "utilities": 800,
+        "misc": 3000
+      },
+      "oneTime": {
+        "depositMonths": 1,
+        "setupAndMoving": 3000
+      }
+    },
+    "shared": {
+      "label": "Shared Flat",
+      "monthly": {
+        "rent": 16000,
+        "food": 6000,
+        "commute": 2500,
+        "utilities": 2000,
+        "misc": 4500
+      },
+      "oneTime": {
+        "depositMonths": 3,
+        "setupAndMoving": 8000
+      }
+    },
+    "1bhk": {
+      "label": "1 BHK Apartment",
+      "monthly": {
+        "rent": 24000,
+        "food": 7500,
+        "commute": 3000,
+        "utilities": 3000,
+        "misc": 6000
+      },
+      "oneTime": {
+        "depositMonths": 5,
+        "setupAndMoving": 18000
+      }
+    }
+  },
+  "officeAreas": [
+    {
+      "name": "Koramangala",
+      "rentMultiplier": 1.15,
+      "suitableAreas": ["Koramangala", "BTM Layout", "HSR Layout", "Ejipura"]
+    },
+    {
+      "name": "Indiranagar",
+      "rentMultiplier": 1.25,
+      "suitableAreas": ["Indiranagar", "Domlur", "CV Raman Nagar", "Jeevanbhima Nagar"]
+    },
+    {
+      "name": "Whitefield",
+      "rentMultiplier": 1.0,
+      "suitableAreas": ["Whitefield", "ITPL", "Brookefield", "Marathahalli"]
+    },
+    {
+      "name": "Electronic City",
+      "rentMultiplier": 0.85,
+      "suitableAreas": ["Electronic City", "Bommasandra", "HSR Layout", "BTM Layout"]
+    },
+    {
+      "name": "HSR Layout",
+      "rentMultiplier": 1.1,
+      "suitableAreas": ["HSR Layout", "BTM Layout", "Bellandur", "Koramangala"]
+    },
+    {
+      "name": "Manyata Tech Park",
+      "rentMultiplier": 0.95,
+      "suitableAreas": ["Nagavara", "Hebbal", "HBR Layout", "Kalyan Nagar"]
+    }
+  ]
+}
